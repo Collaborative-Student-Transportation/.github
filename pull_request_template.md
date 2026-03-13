@@ -9,15 +9,6 @@
 ### Title
 <!-- A concise, human-readable summary of this PR -->
 
-
-### Affected Product(s)
-<!-- Select all that apply -->
-- [ ] Artoo
-- [ ] Portal
-- [ ] Buoy
-- [ ] Boat
-- [ ] Compass
-
 ### What changed and why?
 <!-- Explain what was changed and the reason behind it -->
 
